@@ -1,0 +1,79 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+    <script defer src="Script.js"></script>
+    <title>Crack the code</title>
+</head>
+<body>
+<header>
+<p id="title">Crack The Code</p>
+<div id="ex">
+    <div id="pex"></div>&nbsp; <span>Number of occurant digits</span> &nbsp; &nbsp; &nbsp; &nbsp;
+    <div id="iex"></div>&nbsp; <span>Number of digits in the right place</span> 
+    <div id="rules">Rules</div>
+    <div id="rulesp">
+        <ul>
+            <li><u><b>Objective:</u></b> Guess the other players number.</li>
+            <br>
+            <li><b><u>Setup:</u></b> Each player enters a 4 digits number.</li>
+            <br>
+            <li><b><u>Guessing:</u></b> The player guesses a 4 digits number.</li>
+            <br>
+            <li><b><u>Guess:</u></b> The game tells you how many of the digits you entered exits in other players number and how many are in the right place.</li>
+            <br>
+            <li><b><u>Progress:</u></b> Players keep trying until one of them guesses the other player's entire number.</li>
+            <br>
+            <li><b><u>Winning:</u></b> The first player to guess their opponent's number wins.</li>
+        </ul>
+    </div>
+</div>
+<hr>
+</header>
+<div id="container">
+    <div class="side">
+        <div class="enter"><input id="p1" type="text" placeholder="_ _ _ _" maxlength="4"><img id="eye" src="Eye.svg" alt="" srcset="" onclick="hide(this,0)"></div>
+        <p id="order1">Play!</p>
+        <div class="trials1">
+            <div class="hints">
+                <div class="p"></div>
+                <div class="i"></div>
+            </div>
+        <div class="guess">
+            <div class="digit"></div>
+            <div class="digit"></div>
+            <div class="digit"></div>
+            <div class="digit"></div>
+        </div>
+    </div>
+        
+    </div>
+    <div id="lp"><div  id="line"></div><img id="plus" src="+.svg" alt="+" srcset="" onclick="next_round()"></div>
+    <div class="side">
+       <div class="enter"><input id="p2" type="text" placeholder="_ _ _ _" maxlength="4"><img id="eye" src="Eye.svg" alt="" srcset="" onclick="hide(this,1)"></div> 
+       <p id="order2">Stop!</p>
+        <div class="trials2">
+            <div class="hints">
+                <div class="p"></div>
+                <div class="i"></div>
+            </div>
+        <div class="guess">
+            <div class="digit"></div>
+            <div class="digit"></div>
+            <div class="digit"></div>
+            <div class="digit"></div>
+        </div>
+    </div>
+    </div>
+
+</div>
+<footer>
+    <address>&copy; 2025 Aminetou Tekrour</address>
+</footer>
+</body>
+</html>
